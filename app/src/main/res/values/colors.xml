@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Основная палитра дизайна -->
+    <color name="colorSurfaceWarm">#C4BFAC</color>
+    <color name="colorInkDark">#271118</color>
+    <color name="colorAccentMuted">#68525C</color>
+
+    <!-- Оставляем для совместимости со статусами/разметкой -->
+    <color name="colorWhiteSmoke">#F5F5F5</color>
+    <color name="colorPrimary">#271118</color>
+    <color name="colorPrimaryDark">#271118</color>
+    <color name="colorAccent">#68525C</color>
 </resources>

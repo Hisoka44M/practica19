@@ -1,9 +1,24 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
     <style name="Base.Theme.Practica19" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">@color/colorInkDark</item>
+        <item name="colorSecondary">@color/colorAccentMuted</item>
     </style>
 
     <style name="Theme.Practica19" parent="Base.Theme.Practica19" />
+
+    <style name="BaseContainer">
+        <item name="android:layout_margin">5dp</item>
+        <item name="android:textColor">@color/colorAccentMuted</item>
+    </style>
+
+    <style name="NameText" parent="BaseContainer">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/colorInkDark</item>
+    </style>
+
+    <style name="StateText" parent="BaseContainer">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/colorAccentMuted</item>
+    </style>
 </resources>
