@@ -10,4 +10,5 @@
     <color name="colorPrimary">#271118</color>
     <color name="colorPrimaryDark">#271118</color>
     <color name="colorAccent">#68525C</color>
+    <color name="colorBlackSmoke">#271118</color>
 </resources>

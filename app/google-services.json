@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "675367344311",
+    "firebase_url": "https://practica19-d629c-default-rtdb.firebaseio.com",
+    "project_id": "practica19-d629c",
+    "storage_bucket": "practica19-d629c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:675367344311:android:0059a1ac7a5a573f9a9532",
+        "android_client_info": {
+          "package_name": "com.example.practica19"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBm_bgV5_RFyTyQ4kVN_TzwCM0B7OvN3a4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
